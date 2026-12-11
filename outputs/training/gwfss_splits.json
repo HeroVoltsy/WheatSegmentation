@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "strategy": "image_level_random_split",
+  "train": [
+    "gwfss_000",
+    "gwfss_002",
+    "gwfss_003",
+    "gwfss_004",
+    "gwfss_005",
+    "gwfss_006",
+    "gwfss_007",
+    "gwfss_009"
+  ],
+  "validation": [
+    "gwfss_001",
+    "gwfss_008"
+  ],
+  "note": "Development sample only. Use domain-aware splitting with the full dataset."
+}

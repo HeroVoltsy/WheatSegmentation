@@ -1,0 +1,25 @@
+{
+    "architecture": "Frozen ResNet50 + Classical ML",
+    "backbone": "ResNet50",
+    "weights": "imagenet",
+    "feature_layer": "conv2_block3_out",
+    "input_shape": [
+        256,
+        256,
+        3
+    ],
+    "feature_channels": 259,
+    "n_classes": 4,
+    "class_names": {
+        "0": "background",
+        "1": "head",
+        "2": "stem",
+        "3": "leaf"
+    },
+    "ignore_label": 255,
+    "pixels_per_class_per_image": 1000,
+    "random_state": 42,
+    "training_images": 8,
+    "validation_images": 2,
+    "sampled_training_pixels": 27244
+}

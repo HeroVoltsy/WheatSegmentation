@@ -1,0 +1,42 @@
+[
+  {
+    "sample": "gwfss_000",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_001",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_002",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_003",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_004",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_005",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_006",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_007",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_008",
+    "error": "Python integer 256 out of bounds for uint8"
+  },
+  {
+    "sample": "gwfss_009",
+    "error": "Python integer 256 out of bounds for uint8"
+  }
+]

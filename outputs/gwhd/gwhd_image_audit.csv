@@ -1,0 +1,11 @@
+sample,width,height,n_boxes,valid_boxes,invalid_boxes,domain,country,location,development_stage,file_size_bytes,sha256
+gwhd_000,1024,1024,47,47,0,Arvalis_11,France,VLB,Filling,210447,d8e4e0eea4e93b74f1896df524e5c985a2436d09c54b02d47683fcd89f348a9c
+gwhd_001,1024,1024,57,57,0,NMBU_2,Norway,NMBU,Ripening,251333,0177c0e169b972ac7fcaa5a53387f1d3a342012c68afbb4d22c74ba398815cd8
+gwhd_002,1024,1024,66,66,0,ETHZ_1,Switzerland,Usask,Filling,167766,248cfb01b19be7a222937bbb30b0070b405c4f6a03e210efee9fb23104da48b2
+gwhd_003,1024,1024,65,65,0,Arvalis_6,France,VSC,Filling - Ripening,152176,9fa44e6b0058036ef83a1fb5ffdac1f5ab8a59eedd16e39f4e9ecb037d9b4bb7
+gwhd_004,1024,1024,89,89,0,NMBU_1,Norway,NMBU,Filling,310218,4c1a94684d71d124d7f41d2ade21cab4b8308a8c715ce33bf1d5332d725df323
+gwhd_005,1024,1024,16,16,0,Inrae_1,France,Toulouse,Filling - Ripening,147175,644820d7bce9679d0c01fb4d9c84a0860486acf8723d19300aa6c004735b91c0
+gwhd_006,1024,1024,75,75,0,ETHZ_1,Switzerland,Usask,Filling,196626,d92581aacb2cb31d3f8f8e6ae086299b82238c9f03a51b76e419c7739a76f355
+gwhd_007,1024,1024,39,39,0,Arvalis_5,France,VLB,Filling,123685,4cc35af1bf9f649f8e21ce794fd02ec2fff8bd76aa41ee7202dd32775714ce55
+gwhd_008,1024,1024,36,36,0,Rres_1,UK,Rothamsted,Filling - Ripening,100556,4d643576bc0a63a482a6626e631a55ee50a338efda343424e7e6fa80f0909b06
+gwhd_009,1024,1024,43,43,0,Arvalis_8,France,VLB,Filling - Ripening,157364,25970a49713d98c33dc54161fade34417333cb0d95939c9b4edf2db8235bbae1

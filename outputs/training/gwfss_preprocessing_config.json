@@ -1,0 +1,49 @@
+{
+  "dataset": "GWFSS",
+  "image_size": [
+    512,
+    512
+  ],
+  "image_channels": 3,
+  "image_dtype": "uint8",
+  "image_normalization": "divide_by_255_at_training_time",
+  "mask_dtype": "uint8",
+  "mask_encoding": "class_id",
+  "ignore_index": 255,
+  "max_color_distance": 60,
+  "classes": {
+    "0": {
+      "name": "background",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    "1": {
+      "name": "head",
+      "rgb": [
+        50,
+        255,
+        132
+      ]
+    },
+    "2": {
+      "name": "stem",
+      "rgb": [
+        50,
+        132,
+        255
+      ]
+    },
+    "3": {
+      "name": "leaf",
+      "rgb": [
+        214,
+        255,
+        50
+      ]
+    }
+  },
+  "seed": 42
+}
